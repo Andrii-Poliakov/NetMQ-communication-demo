@@ -1,0 +1,20 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ZeroMQ
+{
+    public enum EndpointKind
+    {
+        Pusher,
+        Puller,
+        Publisher,
+        Subscriber,
+        Requester,
+        Replier,
+        PairBind,
+        PairConnect
+    }
+}

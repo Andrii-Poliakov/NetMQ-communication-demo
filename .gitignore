@@ -1,0 +1,10 @@
+/.vs
+/DemoClient/bin
+/DemoClient/obj
+/DemoServer/bin
+/DemoServer/obj
+/MSMQ/bin
+/MSMQ/obj
+/SharedClassLibrary/bin
+/SharedClassLibrary/obj
+*.user
